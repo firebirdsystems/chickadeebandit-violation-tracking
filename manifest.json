@@ -144,6 +144,9 @@
       "audit_writes": true
     }
   },
+  "file_acls": {
+    "read": "rows"
+  },
   "file_columns": {
     "violations": { "columns": ["photo_file_id"] }
   },
